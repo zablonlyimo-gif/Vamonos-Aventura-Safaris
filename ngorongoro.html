@@ -9,6 +9,7 @@
 
 <meta name="description" content="Descubre el Cráter del Ngorongoro en Tanzania. Observa leones, elefantes, rinocerontes, búfalos y cebras en uno de los destinos naturales más impresionantes de África.">
 <meta name="keywords" content="Ngorongoro Tanzania, safari Ngorongoro, crater Ngorongoro, safaris en Tanzania, animales de África">
+
 <link rel="canonical" href="https://vamonosaventurasafaris.netlify.app/ngorongoro.html">
 
 <meta property="og:title" content="Safari en el Cráter del Ngorongoro - Tanzania">
@@ -17,86 +18,145 @@
 <meta property="og:locale" content="es_ES">
 
 <style>
-*{box-sizing:border-box}
-body{
+* {
+ box-sizing:border-box;
+}
+
+body {
  margin:0;
  font-family:Arial,sans-serif;
  background:#f5f3e9;
  color:#26352b;
- line-height:1.7
+ line-height:1.7;
 }
-header{
+
+header {
  background:#173d2b;
  color:white;
  padding:22px 15px;
- text-align:center
+ text-align:center;
 }
-header h1{color:#e6c56b;margin:0}
-nav{
+
+header h1 {
+ color:#e6c56b;
+ margin:0;
+}
+
+nav {
  display:flex;
  justify-content:center;
  flex-wrap:wrap;
  gap:15px;
  padding:14px;
- background:#24563d
+ background:#24563d;
 }
-nav a{
+
+nav a {
  color:white;
  text-decoration:none;
- font-weight:bold
+ font-weight:bold;
 }
-nav a:hover{color:#e6c56b}
-.hero{
- min-height:390px;
- background:linear-gradient(#0005,#0007),
- url("https://commons.wikimedia.org/wiki/Special:FilePath/Ngorongoro%20Crater%20Tanzania.jpg") center/cover;
+
+nav a:hover {
+ color:#e6c56b;
+}
+
+/* NGORONGORO BACKGROUND IMAGE */
+.hero {
+ min-height:420px;
+ background-color:#24563d;
+ background-image:
+ linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.55)),
+ url("https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Ngorongoro_Crater.jpg");
+ background-position:center;
+ background-size:cover;
+ background-repeat:no-repeat;
  display:flex;
  align-items:center;
  justify-content:center;
  text-align:center;
  color:white;
- padding:35px
+ padding:35px 20px;
 }
-.hero h2{
+
+.hero h2 {
  font-size:36px;
- text-shadow:2px 2px 5px black
+ color:white;
+ text-shadow:2px 2px 6px black;
 }
-.container{
+
+.hero p {
+ color:white;
+ text-shadow:1px 1px 4px black;
+ font-size:18px;
+}
+
+.photo-credit {
+ text-align:center;
+ font-size:12px;
+ color:#666;
+ padding:8px 12px;
+}
+
+.photo-credit a {
+ color:#24563d;
+}
+
+.container {
  max-width:1100px;
  margin:auto;
- padding:25px 18px
+ padding:25px 18px;
 }
-h2,h3{color:#24563d}
-.section{
+
+h2,h3 {
+ color:#24563d;
+}
+
+.section {
  background:white;
  padding:22px;
  margin:20px 0;
  border-radius:12px;
- box-shadow:0 3px 12px #00000012
+ box-shadow:0 3px 12px #00000012;
 }
-.gallery{
+
+.gallery {
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:18px
+ gap:18px;
 }
-.gallery img{
+
+.gallery img {
  width:100%;
  height:220px;
  object-fit:cover;
- border-radius:10px
+ border-radius:10px;
+ display:block;
 }
-.caption{
+
+.caption {
  font-size:14px;
  color:#666;
- margin-top:5px
+ margin-top:5px;
 }
-.highlight{
+
+.image-credit {
+ font-size:11px;
+ color:#777;
+}
+
+.image-credit a {
+ color:#24563d;
+}
+
+.highlight {
  background:#e9e3c9;
  border-left:5px solid #b18a32;
  padding:16px;
- border-radius:6px
+ border-radius:6px;
 }
-.button{
+
+.button {
  display:inline-block;
  background:#b18a32;
  color:white;
@@ -104,19 +164,45 @@ h2,h3{color:#24563d}
  text-decoration:none;
  border-radius:7px;
  font-weight:bold;
- margin:8px 5px
+ margin:8px 5px;
 }
-footer{
+
+.button:hover {
+ background:#8f6c22;
+}
+
+footer {
  background:#173d2b;
  color:white;
  text-align:center;
  padding:25px 15px;
- margin-top:30px
+ margin-top:30px;
 }
-footer a{color:#e6c56b}
-@media(max-width:600px){
- .hero h2{font-size:27px}
- nav{gap:10px}
+
+footer h3 {
+ color:#e6c56b;
+}
+
+footer a {
+ color:#e6c56b;
+}
+
+@media(max-width:600px) {
+ .hero {
+  min-height:340px;
+ }
+
+ .hero h2 {
+  font-size:27px;
+ }
+
+ nav {
+  gap:10px;
+ }
+
+ .gallery {
+  grid-template-columns:1fr;
+ }
 }
 </style>
 
@@ -130,6 +216,7 @@ footer a{color:#e6c56b}
  "touristType":"Safari and wildlife tourism"
 }
 </script>
+
 </head>
 
 <body>
@@ -154,20 +241,30 @@ footer a{color:#e6c56b}
 </div>
 </section>
 
+<p class="photo-credit">
+Fotografía panorámica:
+<a href="https://commons.wikimedia.org/wiki/File:Panorama_of_Ngorongoro_Crater.jpg" target="_blank">Zenith4237 / Wikimedia Commons</a>.
+Licencia:
+<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+</p>
+
 <main class="container">
 
 <section class="section">
 <h2>Bienvenidos al Ngorongoro</h2>
+
 <p>
 El Área de Conservación de Ngorongoro se encuentra en el norte de Tanzania.
 Es uno de los destinos más extraordinarios para realizar un safari y descubrir
 la riqueza natural de África.
 </p>
+
 <p>
 Su principal atractivo es el famoso Cráter del Ngorongoro, una enorme caldera
 volcánica que ofrece paisajes espectaculares y un hábitat importante para
 numerosos animales salvajes.
 </p>
+
 <p>
 Durante un safari, los visitantes pueden disfrutar de paisajes verdes,
 llanuras abiertas, bosques, lagos y una gran variedad de especies animales.
@@ -176,6 +273,7 @@ llanuras abiertas, bosques, lagos y una gran variedad de especies animales.
 
 <section class="section">
 <h2>Los animales del Ngorongoro</h2>
+
 <p>
 El cráter es conocido por la diversidad de animales que viven en su interior.
 Es un lugar especial para observar diferentes especies en un mismo ecosistema.
@@ -184,39 +282,75 @@ Es un lugar especial para observar diferentes especies en un mismo ecosistema.
 <div class="gallery">
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/African%20lion%20male.jpg" alt="León africano">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/The_African_Lion.jpg"
+alt="León africano"
+loading="lazy">
 <p><strong>León africano</strong></p>
 <p class="caption">Uno de los grandes depredadores de la sabana.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:The_African_Lion.jpg" target="_blank">Yakop12 / Wikimedia Commons</a> · CC0
+</p>
 </div>
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/African%20elephant%20bull.jpg" alt="Elefante africano">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/African_Elephant.jpg"
+alt="Elefante africano"
+loading="lazy">
 <p><strong>Elefante africano</strong></p>
 <p class="caption">El gigante terrestre de África.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:African_Elephant.jpg" target="_blank">Trevor Ohlssen / Wikimedia Commons</a> · Dominio público
+</p>
 </div>
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Black%20rhinoceros.jpg" alt="Rinoceronte negro">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/BlackRhino-USFWS.jpg"
+alt="Rinoceronte negro"
+loading="lazy">
 <p><strong>Rinoceronte negro</strong></p>
 <p class="caption">Una especie amenazada que encuentra protección en esta área.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:BlackRhino-USFWS.jpg" target="_blank">John y Karen Hollingsworth / USFWS</a> · Dominio público
+</p>
 </div>
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/African%20buffalo.jpg" alt="Búfalo africano">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/African_Buffalo.jpg"
+alt="Búfalo africano"
+loading="lazy">
 <p><strong>Búfalo africano</strong></p>
 <p class="caption">Un animal poderoso que vive en grupos.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:African_Buffalo.jpg" target="_blank">Stefan Ehrbar / Wikimedia Commons</a> · CC0
+</p>
 </div>
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thomson%27s%20gazelle.jpg" alt="Gacela de Thomson">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Thomson%27s_Gazelle.jpg"
+alt="Gacela de Thomson"
+loading="lazy">
 <p><strong>Gacela de Thomson</strong></p>
 <p class="caption">Una gacela rápida y elegante de las llanuras.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:Thomson%27s_Gazelle.jpg" target="_blank">Stig Nygaard / Wikimedia Commons</a> · CC BY 2.0
+</p>
 </div>
 
 <div>
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Plains%20zebra.jpg" alt="Cebra de las llanuras">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Plains_Zebras.jpg"
+alt="Cebra de las llanuras"
+loading="lazy">
 <p><strong>Cebra de las llanuras</strong></p>
 <p class="caption">Sus rayas características la hacen inconfundible.</p>
+<p class="image-credit">
+Foto: <a href="https://commons.wikimedia.org/wiki/File:Plains_Zebras.jpg" target="_blank">Rose Davies / Wikimedia Commons</a> · CC BY 2.0
+</p>
 </div>
 
 </div>
@@ -252,6 +386,7 @@ que puede atraer flamencos y otras aves acuáticas.
 
 <section class="section">
 <h2>La experiencia de un safari</h2>
+
 <p>
 Un safari en Ngorongoro ofrece la oportunidad de observar animales en su
 entorno natural, aprender sobre sus comportamientos y disfrutar de los
@@ -267,26 +402,40 @@ indicaciones de tu guía y las normas del área de conservación.
 
 <section class="section" style="text-align:center">
 <h2>Explora Ngorongoro con nosotros</h2>
+
 <p>
 ¿Sueñas con descubrir el Cráter del Ngorongoro?
 Vamonos Aventura Safaris te invita a conocer la belleza natural de Tanzania.
 </p>
-<a class="button" href="https://wa.me/255766959102" target="_blank">Contactar por WhatsApp</a>
-<a class="button" href="mailto:zablonlyimo@gmail.com">Enviar un correo</a>
+
+<a class="button"
+href="https://wa.me/255766959102"
+target="_blank"
+rel="noopener">
+Contactar por WhatsApp
+</a>
+
+<a class="button"
+href="mailto:zablonlyimo@gmail.com">
+Enviar un correo
+</a>
 </section>
 
 </main>
 
 <footer>
 <h3>Vamonos Aventura Safaris</h3>
+
 <p>Arusha, Tanzania</p>
 <p>WhatsApp: +255 766 959 102</p>
 <p>Email: zablonlyimo@gmail.com</p>
+
 <p>
 <a href="https://www.instagram.com/zeddylyimo911">Instagram</a> |
 <a href="https://www.tiktok.com/@zeddylyimo911">TikTok</a> |
 <a href="https://www.facebook.com/share/1dpQJBsVxF/">Facebook</a>
 </p>
+
 <p>© 2026 Vamonos Aventura Safaris. Todos los derechos reservados.</p>
 </footer>
 
